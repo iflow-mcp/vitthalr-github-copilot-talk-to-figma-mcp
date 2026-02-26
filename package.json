@@ -1,11 +1,11 @@
 {
-  "name": "github-copilot-talk-to-figma-mcp-plugin",
+  "name": "@iflow-mcp/vitthalr-github-copilot-talk-to-figma-mcp",
   "description": "GitHub Copilot Talk to Figma MCP",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "module": "dist/server.js",
   "main": "dist/server.js",
   "bin": {
-    "github-copilot-talk-to-figma-mcp-plugin": "dist/server.js"
+    "iflow-mcp-vitthalr-github-copilot-talk-to-figma-mcp": "dist/server.js"
   },
   "files": [
     "dist",
@@ -23,6 +23,7 @@
   },
   "devDependencies": {
     "@types/bun": "latest",
+    "@types/ws": "^8.18.1",
     "bun-types": "^1.2.5",
     "tsup": "^8.4.0",
     "typescript": "^5.0.0"
